@@ -1,0 +1,9 @@
+{
+  "name": "brand-jam-backend",
+  "version": "1.0.0",
+  "description": "Lightweight backend for Brand Jam (Team REQUIM) — serves the frontend and tracks viral flywheel metrics.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
